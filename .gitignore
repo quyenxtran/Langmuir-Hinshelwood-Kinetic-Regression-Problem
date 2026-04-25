@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+# Legacy/support artifacts not needed for publication
+plot_q2_results.ps1
+q2_fit_diagnostics.png
+q2_gas_solid_kinetics_fit.md

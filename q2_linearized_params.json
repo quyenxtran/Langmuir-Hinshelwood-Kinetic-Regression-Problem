@@ -1,0 +1,14 @@
+{
+  "linearized_k1": 0.014315799765096825,
+  "linearized_Ea1_J_per_mol": 21424.411861523946,
+  "linearized_Ea1_kJ_per_mol": 21.424411861523946,
+  "linearized_k1_intercept_ln_k1": -4.246391472967399,
+  "linearized_k1_slope_minus_Ea1_over_R": -2576.764469990799,
+  "linearized_k1_r_squared": 0.9998256123242623,
+  "linearized_k2": 0.00011963022471169766,
+  "linearized_Ea2_J_per_mol": 10637.116725057062,
+  "linearized_Ea2_kJ_per_mol": 10.637116725057062,
+  "linearized_k2_intercept_ln_k2": -9.031105033394045,
+  "linearized_k2_slope_minus_Ea2_over_R": -1279.3510793869823,
+  "linearized_k2_r_squared": 0.9852529022798979
+}
